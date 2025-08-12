@@ -1,4 +1,12 @@
+# 💫 Hi 👋, I'm Tarun Mahata
+**A passionate Web Development  || Full Stack developer**
 
+Email Me 👉 ✉️ **mahatatarun12@gmail.com** 😊😊
+
+- 🔭 **I’m currently working on:** AI-Powered Blog
+ Application and https://getjobcatalyst.com/
+- 🌱 **I’m currently learning:** Node.js and Prompt Engineering
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Tarunmahata) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahatatarun12@gmail.com) 
 
